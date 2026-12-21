@@ -109,6 +109,16 @@ export const tools: ToolMeta[] = [
     accent: 'from-fuchsia-400 to-pink-500',
     tags: ['识别', '解析'],
   },
+  {
+    id: 'seal-generator',
+    name: '在线印章生成器',
+    description: '圆形公章、方形私章在线生成，自定义文字、颜色与做旧质感，导出透明 PNG。',
+    category: 'stamp',
+    icon: 'Stamp',
+    accent: 'from-rose-500 to-red-600',
+    tags: ['公章', '私章', '透明PNG'],
+    badge: '新',
+  },
 ]
 
 export const categories: CategoryMeta[] = [
@@ -117,6 +127,7 @@ export const categories: CategoryMeta[] = [
   { id: 'photo', name: '证件照', description: '标准尺寸与换背景' },
   { id: 'pdf', name: 'PDF 工具', description: '图片与 PDF 互转' },
   { id: 'qrcode', name: '二维码', description: '生成与解析二维码' },
+  { id: 'stamp', name: '印章签名', description: '在线生成印章' },
 ]
 
 export const getTool = (id: string) => tools.find((tool) => tool.id === id)

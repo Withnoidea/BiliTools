@@ -16,4 +16,5 @@ export const toolComponents: Record<string, ComponentType> = {
   'pdf-merge-split': lazy(() => import('./pdf/PdfMergeSplit').then((m) => ({ default: m.PdfMergeSplit }))),
   'pdf-compress': lazy(() => import('./pdf/PdfCompress').then((m) => ({ default: m.PdfCompress }))),
   ocr: lazy(() => import('./image/Ocr').then((m) => ({ default: m.Ocr }))),
+  'seal-generator': lazy(() => import('./image/SealGenerator').then((m) => ({ default: m.SealGenerator }))),
 }

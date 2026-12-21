@@ -1,4 +1,4 @@
-export type ToolCategory = 'image' | 'photo' | 'pdf' | 'qrcode'
+export type ToolCategory = 'image' | 'photo' | 'pdf' | 'qrcode' | 'stamp'
 
 export interface ToolMeta {
   id: string

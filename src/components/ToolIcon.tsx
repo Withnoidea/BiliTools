@@ -9,6 +9,7 @@ import {
   ScanLine,
   Combine,
   ScanText,
+  Stamp,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -23,6 +24,7 @@ const iconMap: Record<string, LucideIcon> = {
   ScanLine,
   Combine,
   ScanText,
+  Stamp,
 }
 
 export function ToolIcon({ name, className }: { name: string; className?: string }) {
